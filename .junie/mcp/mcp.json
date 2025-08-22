@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "C:\\php\\php8.2\\php.exe",
+            "args": [
+                "C:\\Users\\rashid.khitilov\\Desktop\\laravel-vue-full-stack\\backend\\artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
